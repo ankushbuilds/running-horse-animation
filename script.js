@@ -1,0 +1,1 @@
+// Horse animation script
